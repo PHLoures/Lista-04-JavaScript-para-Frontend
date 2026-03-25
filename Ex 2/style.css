@@ -1,0 +1,16 @@
+#bloco {
+    width: 150px;
+    height: 150px;
+    line-height: 150px;
+    text-align: center;
+    border: 2px solid gray;
+    margin: 20px 0;
+    transition: all 0.3s;
+}
+
+.destacado {
+    background-color: lightblue;
+    border-color: blue;
+    font-weight: bold;
+    transform: scale(1.1);
+}

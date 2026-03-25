@@ -1,0 +1,17 @@
+#campoTexto {
+    padding: 5px;
+    width: 200px;
+}
+
+#btnAdicionar {
+    padding: 5px 10px;
+    margin-left: 5px;
+}
+
+ul {
+    margin-top: 15px;
+}
+
+li {
+    margin-bottom: 5px;
+}
